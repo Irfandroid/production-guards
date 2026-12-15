@@ -76,21 +76,21 @@ def layout(*, number: str, level: str, title: str, summary: str, body: str,
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{esc(title)} · AI Portfolio Lab</title>
+<title>{esc(title)}</title>
 <meta name="theme-color" content="#20281f">
 <link rel="stylesheet" href="{STYLE}">
 </head>
 <body>
 <header class="topbar">
-  <a class="brand" href="https://irfandroid.github.io/work/ai-lab">
-    <span class="mark">AI</span><span><strong>Portfolio Lab</strong><small>project {esc(number)}</small></span>
+  <a class="brand" href="{esc(repo)}">
+    <span class="mark">AI</span><span><strong>AI Project</strong><small>project {esc(number)}</small></span>
   </a>
   <p class="crumb">{esc(number)} / {esc(level)}</p>
   <a class="source" href="{esc(repo)}" target="_blank" rel="noreferrer">GitHub ↗</a>
 </header>
 
 <main>
-  <p class="eyebrow">AI Portfolio Lab / {esc(level)}</p>
+  <p class="eyebrow">AI Project / {esc(level)}</p>
   <h1>{esc(title)}</h1>
   <p class="lede">{esc(summary)}</p>
   <div class="chips">{chips}</div>
@@ -111,7 +111,6 @@ def layout(*, number: str, level: str, title: str, summary: str, body: str,
 
 <footer class="foot">
   <span>Runs locally. No API key. Synthetic data where labeled.</span>
-  <span><a href="https://github.com/Irfandroid/ai-portfolio-lab">monorepo</a></span>
 </footer>
 </body>
 </html>"""

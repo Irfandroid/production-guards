@@ -19,7 +19,7 @@ import ui  # noqa: E402
 import weblab  # noqa: E402
 from guard import GuardedAgent  # noqa: E402
 
-REPO = "https://github.com/Irfandroid/ai-lab-production-guards"
+REPO = "https://github.com/Irfandroid/production-guards"
 EVAL = json.loads((ROOT / "reports" / "eval.json").read_text(encoding="utf-8"))
 
 
