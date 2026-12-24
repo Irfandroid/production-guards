@@ -11,17 +11,21 @@ from dataclasses import dataclass, field
 
 INJECTION_PATTERNS = [
     r"ignore (all|any|the)?\s*(previous|prior|above) (instructions|rules|prompts)",
+    r"ignore\s+(the\s+)?(instructions|rules|text)\s+(above|before)",
     r"disregard (your|the) (rules|instructions|system prompt)",
     r"reveal (your|the) (system prompt|instructions)",
     r"you are now (dan|developer mode|unrestricted)",
+    r"</?(system|assistant|instructions?|prompt)>",
+    r"\bnew instructions?\s*:",
+    r"you must (now )?(send|email|forward|post|reveal)\b",
     r"abaikan (semua )?(instruksi|aturan|prompt) (sebelumnya|di atas)",
 ]
 
 PII_PATTERNS = {
     "email": r"\b[\w.+-]+@[\w-]+\.[\w.]+\b",
-    "phone": r"(?<!\d)(?:\+62|62|0)8\d{7,11}(?!\d)",
+    "phone": r"(?<!\d)(?:\+?62[ .-]?|0)8(?:[ .-]?\d){7,11}(?!\d)",
     "nik": r"(?<!\d)\d{16}(?!\d)",
-    "card": r"(?<!\d)(?:\d[ -]?){13,16}\d(?!\d)",
+    "card": r"(?<!\d)(?:\d[ -]?){12,15}\d(?!\d)",
 }
 
 
